@@ -1609,7 +1609,7 @@ checksum = "f17a85883d4e6d00e8a97c586de764dabcc06133f7f1d55dce5cdc070ad7fe59"
 
 [[package]]
 name = "woomer"
-version = "0.2.0"
+version = "0.3.0"
 dependencies = [
  "image 0.25.9",
  "libwayshot",
