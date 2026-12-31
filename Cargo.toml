@@ -8,6 +8,6 @@ edition = "2021"
 [dependencies]
 image = "0.25.9"
 libwayshot = { git = "https://github.com/waycrate/wayshot", branch = "freeze-feat-andreas" }
-raylib = { version = "5.5.1", features = ["wayland", "opengl_33"] }
+raylib = { version = "6", features = ["wayland", "opengl_33"] }
 [features]
 dev = []
