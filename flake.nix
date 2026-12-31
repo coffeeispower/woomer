@@ -62,6 +62,8 @@
           pkg-config
           clang
           wayland
+          glfw
+          glfw.dev
         ];
         inherit buildInputs;
         LD_LIBRARY_PATH = pkgs.lib.makeLibraryPath buildInputs;
