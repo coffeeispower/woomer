@@ -40,6 +40,7 @@ Dependencies:
 - pkg-config
 - clang (for compiling raylib)
 - libclang (for bindgen)
+- glfw (with wayland support)
 
 Like with any other rust program you can run:
 
